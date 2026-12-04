@@ -1,5 +1,9 @@
 # 🎓 Qodex - Plateforme de Quiz Éducatifs
 
+## Overview
+
+MVC-style app with teacher CRUD for quizzes/questions/categories, student quiz-taking and results, security helpers, SQL schema, and UML/use-case diagrams.
+
 Plateforme web interactive pour créer et passer des quiz. Développée en PHP natif avec architecture MVC, orientée sécurité et bonnes pratiques.
 
 ![PHP](https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat&logo=php&logoColor=white)
